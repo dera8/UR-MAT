@@ -10,7 +10,7 @@ The page separates the Zenodo v3 release (8 scenes) from the published ACM MM 20
 - `tools/build_ue_preview.py` documents the geometry-preserving conversion of the author's material-aware Bryggen_ue.glb. Its local paths can be adjusted to the downloaded source.
 - `python tools/fetch_viewer_vendor.py` fetches the pinned Three.js 0.170.0 browser modules and MIT license.
 
-The 3D preview loads only when requested. The UE preview preserves material assignments, UVs, normals and PBR channels while reducing texture resolution. The viewer exposes textured appearance, metadata-derived material classes and a material inspector. Geometry counts describe this source file only. GIF playback starts only on request. All interactions support keyboard input; 3D supports arrows and +/- as well as pointer gestures.
+The 3D preview loads only when requested. The UE preview preserves material assignments, UVs, normals and PBR channels while reducing texture resolution. The viewer exposes textured appearance, metadata-derived material classes and a material inspector. Geometry counts describe this source file only. All interactions support keyboard input; 3D supports arrows and +/- as well as pointer gestures.
 
 Dataset download and licensing information remain with the linked Zenodo record. The repository's existing LICENSE is unchanged; Three.js retains its upstream MIT license.
 

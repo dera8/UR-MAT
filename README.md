@@ -1,6 +1,6 @@
 # UR-MAT: URban MATerials Dataset
 
-**[Explore the interactive project page](https://dera8.github.io/UR-MAT/)** — aligned modality previews, an animated comparison, an interactive 3D scene and sourced measurements.
+**[Explore the interactive project page](https://dera8.github.io/UR-MAT/)** — aligned modality previews, an interactive 3D scene, published results and downloads.
 
 [![DOI](https://img.shields.io/badge/DOI-10.1145/3746027.3758314-blue.svg)](https://doi.org/10.1145/3746027.3758314)
 
@@ -11,15 +11,15 @@
 
 ## 📦 Dataset Contents
 
-UR-MAT includes **7 European city districts** (Trastevere, Louvre, Bryggen, etc.), each modeled with georeferenced 3D meshes and PBR materials. The dataset provides:
+UR-MAT v3 includes **8 European city districts** (Trastevere, Louvre, Bryggen, Canary Wharf, CityLife, Siemensstadt, Eixample and, new in v3, the Maradona stadium), each modeled with georeferenced 3D meshes and PBR materials. The dataset provides:
 
 ## Link to the dataset
-[https://zenodo.org/records/16748119](https://zenodo.org/records/18911512) 
+[https://zenodo.org/records/18911512](https://zenodo.org/records/18911512) (v3, DOI 10.5281/zenodo.18911512)
 
 ### 📁 Folder Structure
 
 ```
-Dataset_URMAT_v2/
+Dataset_URMAT_v3/
 ├── Trastevere_mapping/              # Mesh-to-material mapping + camera poses
 ├── Trastevere_pointclouds/         # Colored 3D point clouds (with material labels)
 ├── ...                             
@@ -65,7 +65,22 @@ If you use UR-mat in your research, please cite:
   author={Russo, Debora and Mazzocca, Nicola and Vittorini, Valeria},
   booktitle={Proceedings of the 33rd ACM International Conference on Multimedia},
   pages={13164--13169},
-  year={2025}
+  year={2025},
+  doi={10.1145/3746027.3758314}
+}
+```
+
+The design framework and the eight-scene version are described in *A material-aware, multi-modal synthetic dataset for smart city applications: Design and construction*, [Information Sciences 747, 2026](https://doi.org/10.1016/j.ins.2026.123461).
+
+```bibtex
+@article{russo2026material,
+  title={A material-aware, multi-modal synthetic dataset for smart city applications: Design and construction},
+  author={Russo, Debora and Amalfitano, Domenico and Di Martino, Gerardo and Mazzocca, Nicola and Vittorini, Valeria},
+  journal={Information Sciences},
+  volume={747},
+  pages={123461},
+  year={2026},
+  doi={10.1016/j.ins.2026.123461}
 }
 ```
 
