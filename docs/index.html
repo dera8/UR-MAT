@@ -4,11 +4,11 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>UR-MAT: eight urban scenes with a material on every surface</title>
 <meta name="description" content="UR-MAT is an open synthetic dataset of eight European districts: aligned RGB, depth, material and mesh labels, point clouds and 3D scenes, with physical material properties.">
-<meta name="theme-color" content="#ff5a3c">
+<meta name="theme-color" content="#ffb3a1">
 <link rel="canonical" href="https://dera8.github.io/UR-MAT/">
 <meta property="og:type" content="website"><meta property="og:url" content="https://dera8.github.io/UR-MAT/">
 <meta property="og:title" content="UR-MAT: eight urban scenes with a material on every surface"><meta property="og:description" content="Open synthetic dataset: images, depth, material labels, point clouds and 3D scenes of eight European districts."><meta property="og:image" content="https://dera8.github.io/UR-MAT/assets/social.png"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=b1067159">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=10d21cbc">
 <script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/"}}</script>
 <script src="app.js?v=dac20087" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"UR-MAT","description":"Multimodal, material-aware synthetic dataset of eight European urban districts.","url":"https://dera8.github.io/UR-MAT/","identifier":"https://doi.org/10.5281/zenodo.18911512","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Person","name":"Debora Russo","url":"https://dera8.github.io/"}}</script>
@@ -17,9 +17,15 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="hero">
   <div class="strip"><a href="https://dera8.github.io/">Debora Russo</a><nav aria-label="Main"><a href="#explore">Explore</a><a href="#geometry">3D</a><a href="#results">Results</a><a href="#download">Download</a></nav></div>
-  <h1 aria-label="UR-MAT"><span>U</span><span>R</span><span>-</span><span>M</span><span>A</span><span>T</span></h1>
-  <div class="under"><p>Eight European districts with a material on every surface.</p>
-    <div><p class="by">Debora Russo, Nicola Mazzocca, Valeria Vittorini<br>ACM Multimedia 2025, Dataset Track</p><p class="go" style="align-items:center"><a class="btn" href="#download">Get the dataset</a><a href="https://doi.org/10.1145/3746027.3758314">Paper</a><a href="https://github.com/dera8/UR-MAT">Code</a></p></div></div>
+  <div class="top">
+    <div>
+      <h1>UR-MAT</h1>
+      <p class="say">Eight European districts with a material on every surface.</p>
+      <p class="by"><span>Debora Russo</span>, <span>Nicola Mazzocca</span>, <span>Valeria Vittorini</span><br>ACM Multimedia 2025, Dataset Track</p>
+      <p class="go"><a class="btn" href="#download">Get the dataset</a><a href="https://doi.org/10.1145/3746027.3758314">Paper</a><a href="https://github.com/dera8/UR-MAT">Code</a></p>
+    </div>
+    <div class="scene"><img src="assets/louvre-layers.svg" width="1200" height="900" alt="The Louvre courtyard and pyramid drawn as one scene and cut into four slices: colour, material labels, depth and point cloud"></div>
+  </div>
 </header>
 <main id="main">
 <div class="compare" id="compare"><img src="assets/louvre-rgb.webp" width="640" height="480" alt="Synthetic view of the Louvre courtyard and glass pyramid"><img class="overlay" id="overlay" src="assets/louvre-material.webp" width="640" height="480" alt="The same view as material labels: glass in cyan, limestone in yellow, slate in blue"><div class="divider" aria-hidden="true"><span>Drag</span></div><input id="wipe" type="range" min="0" max="100" value="50" aria-label="Reveal material labels over the image"></div>
